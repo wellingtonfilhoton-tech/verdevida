@@ -383,4 +383,39 @@ text-align: justify;
 span{
     color: var(--verde-claro);
 }
+@media (max-width: 768px){
+  .area-interna .imagem-direita,
+  .area-interna .imagem-esquerda,
+  .cardapio .imagem-direita{
+    float: none;
+    display: block;
+    margin: 20px auto;
+    width: 220px;
+  }
+}
+@media (max-width: 425px){
+  .area-interna .imagem-direita,
+  .area-interna .imagem-esquerda,
+  .cardapio .imagem-direita{
+    width: 90%;
+  }
+}
+.form-contato {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-contato label {
+  font-weight: bold;
+}
+
+.form-contato input,
+.form-contato select,
+.form-contato textarea {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #333;
+}
 
