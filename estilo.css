@@ -411,11 +411,20 @@ span{
   font-weight: bold;
 }
 
-.form-contato input,
-.form-contato select,
+.form-contato input{
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #333;
+}
 .form-contato textarea {
   padding: 8px;
   border-radius: 5px;
   border: 1px solid #333;
 }
+.form-contato select{
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #333;
+}
+
 
